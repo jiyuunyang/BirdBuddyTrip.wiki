@@ -1,14 +1,14 @@
 - [🏠Home](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
 - 팀
-  - [💻Developers](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+  - [💻Developers](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/Developers)
   - [🤝🏻Teamrule](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/TeamRule)
 - Tech
-  - [🛠️stack](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
-- [기획]()
-  - [✅Requirements](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+  - [🛠️Stack](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/Stack)
+- 기획
+  - [✅Requirements](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/Requirements)
   - [🥫DB schema](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/DB)
-  - [🖌️WireFrame](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/WireFrame)
-  - [📖API](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
-  - [📈 FlowChart](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
-  - [🌐FinalAppView](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
-- [기술 레퍼런스](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+  - [🖌️Wire Frame](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/WireFrame)
+  - [📖API](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/API)
+  - [📈 Flow Chart](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/FlowChart)
+  - [🌐Final App View](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/FinalAppView)
+- [References](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/References)
